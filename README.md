@@ -1,2 +1,2 @@
 # Demo-class
-demo class for git learning
+demo class for git learning.
